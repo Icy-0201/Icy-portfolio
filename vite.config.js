@@ -10,3 +10,7 @@ export default defineConfig({
     open: true,
   }
 })
+export default defineConfig({
+  base: './',
+  // 保留你原来的其他配置
+})
